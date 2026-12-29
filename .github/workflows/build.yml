@@ -22,6 +22,8 @@ jobs:
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2.1'
 
       - name: Build mod
         run: gradle build
@@ -31,3 +33,4 @@ jobs:
         with:
           name: LibFliteBlocker
           path: build/libs/*.jar
+          if-no-files-found: error
