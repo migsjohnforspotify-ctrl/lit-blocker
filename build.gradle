@@ -1,0 +1,29 @@
+
+plugins {
+    id 'fabric-loom' version '1.9-SNAPSHOT'
+}
+
+version = '1.0.0'
+group = 'com.itzicecold'
+
+base {
+    archivesName = 'LibFliteBlocker'
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings 'net.fabricmc:yarn:1.21.11+build.4:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.18.4'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.0+1.21.11'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
